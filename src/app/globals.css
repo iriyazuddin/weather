@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@plugin "daisyui" {
+  themes: light --default, black --prefersdark;
+}
+
+[data-theme='light'] {
+  --custom-border: #e4e4e7;
+  --bg-color: #ffffff;
+}
+
+[data-theme='black'] {
+  --custom-border: #27272a;
+  --bg-color: var(--color-base-100);
+}
+
+@layer base {
+  :root {
+    --chart-1: #4987df;
+    --chart-2: #10b796;
+    --chart-3: #f3b735;
+    --chart-4: #ff8442;
+    --chart-5: #928dce;
+    --chart-6: #7cd0a2;
+  }
+
+  .dark {
+    --chart-1: #5281e0;
+    --chart-2: #3cddbc;
+    --chart-3: #edc05e;
+    --chart-4: #f79e6e;
+    --chart-5: #a59fdf;
+    --chart-6: #88ddae;
+  }
+}
